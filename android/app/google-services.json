@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "692312168634",
+    "project_id": "relaypay-78cd2",
+    "storage_bucket": "relaypay-78cd2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:692312168634:android:3d575618e0ed633ded0a83",
+        "android_client_info": {
+          "package_name": "com.example.relaypay"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "692312168634-ekthnc18bi4eebmrmer7olster8pfuhp.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBZREwYCHMDKlxCnnrxgBmmL4NBTIooVJ8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "692312168634-ekthnc18bi4eebmrmer7olster8pfuhp.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
